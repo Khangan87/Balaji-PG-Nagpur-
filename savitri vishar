@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Balaji PG Nagpur — Comfortable, secure PG accommodations for ladies & gents in Nagpur. Monthly & short-term stays, meals, Wi‑Fi, laundry." />
+  <title>Balaji PG Nagpur</title>
+  <!-- FAVICON: replace /favicon.ico with your file -->
+  <link rel="icon" href="/favicon.ico">
+
+  <!-- Google fonts (optional) -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --brand:#ff6b00; /* orange */
+      --muted:#6b7280;
+      --bg:#ffffff;
+      --card:#f8fafc;
+      --radius:12px;
+      font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#fff 0%, #fbfbfd 100%);color:#0f172a}
+    header{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;background:transparent}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:48px;height:48px;border-radius:10px;background:var(--brand);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav a{margin-left:18px;text-decoration:none;color:inherit;font-weight:600}
+    .cta{background:var(--brand);color:white;padding:10px 14px;border-radius:10px;text-decoration:none}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:36px;align-items:center;padding:48px 24px}
+    .hero h1{font-size:34px;margin:0 0 10px}
+    .hero p{margin:0 0 18px;color:var(--muted)}
+    .features{display:flex;gap:10px;flex-wrap:wrap}
+    .pill{background:var(--card);padding:8px 12px;border-radius:999px;font-weight:600}
+
+    /* CARD GRID */
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;padding:18px 24px}
+    .card{background:white;border-radius:var(--radius);box-shadow:0 6px 18px rgba(12,20,40,0.06);overflow:hidden}
+    .card img{width:100%;height:180px;object-fit:cover;display:block}
+    .card-body{padding:14px}
+    .price{color:var(--brand);font-weight:700}
+
+    /* GALLERY */
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:18px 24px}
+    .gallery img{width:100%;height:120px;object-fit:cover;border-radius:8px}
+
+    /* CONTACT */
+    .contact{display:grid;grid-template-columns:1fr 380px;gap:18px;padding:24px}
+    .form input,.form textarea{width:100%;padding:10px;border:1px solid #e6e9ef;border-radius:8px;margin-bottom:10px}
+    .btn{background:var(--brand);color:white;padding:10px 14px;border-radius:8px;border:none;cursor:pointer}
+
+    footer{padding:18px 24px;background:#07132a;color:#dce9ff;margin-top:28px;border-radius:10px}
+
+    /* Responsiveness */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;gap:20px}
+      .grid{grid-template-columns:repeat(2,1fr)}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+      .contact{grid-template-columns:1fr}
+    }
+    @media (max-width:520px){
+      nav a{display:none}
+      .grid{grid-template-columns:1fr}
+      .gallery img{height:90px}
+      .logo{width:44px;height:44px}
+      .hero h1{font-size:24px}
+    }
+
+    /* small utility */
+    .muted{color:var(--muted)}
+    .center{display:flex;align-items:center;justify-content:center}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">B</div>
+      <div>
+        <div style="font-weight:700">Balaji PG</div>
+        <div style="font-size:12px;color:var(--muted)">Nagpur - Ladies & Gents</div>
+      </div>
+    </div>
+    <nav>
+      <a href="#rooms">Rooms</a>
+      <a href="#amenities">Amenities</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+      <a class="cta" href="#book">Book Now</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Comfortable, Secure & Affordable PG in Nagpur</h1>
+        <p>Balaji PG offers single & double occupancy rooms with meals, high-speed Wi‑Fi, 24/7 security and laundry service. Separate blocks for ladies and gents.</p>
+        <div class="features">
+          <div class="pill">24/7 Security</div>
+          <div class="pill">Wi‑Fi</div>
+          <div class="pill">Meals</div>
+          <div class="pill">AC & Non‑AC</div>
+          <div class="pill">Laundry</div>
+        </div>
+
+        <div style="margin-top:18px;display:flex;gap:10px;align-items:center">
+          <a class="btn" href="#book">Check Availability</a>
+          <a style="padding:10px 12px;border-radius:8px;text-decoration:none;border:1px solid #e6e9ef" href="tel:+919545271155">Call: 9545271155</a>
+        </div>
+
+        <div style="margin-top:12px;color:var(--muted);font-size:13px">Address: Near XYZ, Nagpur. (Replace with exact address)</div>
+      </div>
+
+      <div style="background:linear-gradient(180deg,#fff, #fffbf5);padding:18px;border-radius:14px;box-shadow:0 8px 30px rgba(255,107,0,0.08)">
+        <div style="font-weight:700;margin-bottom:8px">Quick availability</div>
+        <div style="display:flex;flex-direction:column;gap:8px">
+          <div style="background:white;padding:12px;border-radius:10px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-size:14px;font-weight:700">Single Occupancy</div>
+              <div class="muted" style="font-size:13px">Non-AC / Shared washroom</div>
+            </div>
+            <div style="text-align:right"><div class="price">₹6,500/mo</div><div style="font-size:12px;color:var(--muted)">starting</div></div>
+          </div>
+
+          <div style="background:white;padding:12px;border-radius:10px;display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-size:14px;font-weight:700">Double Occupancy</div>
+              <div class="muted" style="font-size:13px">AC / Attached washroom</div>
+            </div>
+            <div style="text-align:right"><div class="price">₹10,000/mo</div><div style="font-size:12px;color:var(--muted)">starting</div></div>
+          </div>
+
+          <div style="font-size:13px;color:var(--muted);text-align:center">Prices indicative — replace with your pricing</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="rooms">
+      <h2 style="padding:6px 24px">Rooms & Pricing</h2>
+      <div class="grid">
+        <!-- Room card: replace image src with real photos -->
+        <div class="card">
+          <img src="https://via.placeholder.com/800x480?text=Single+Room" alt="Single room">
+          <div class="card-body">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div style="font-weight:700">Single Occupancy</div>
+                <div class="muted" style="font-size:13px">Non-AC • Shared washroom</div>
+              </div>
+              <div class="price">₹6,500</div>
+            </div>
+            <div style="margin-top:8px;font-size:13px;color:var(--muted)">Includes breakfast & dinner</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/800x480?text=Double+Room" alt="Double room">
+          <div class="card-body">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div style="font-weight:700">Double Occupancy</div>
+                <div class="muted" style="font-size:13px">AC option • Attached washroom</div>
+              </div>
+              <div class="price">₹10,000</div>
+            </div>
+            <div style="margin-top:8px;font-size:13px;color:var(--muted)">Monthly rent per room</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://via.placeholder.com/800x480?text=Deluxe+Room" alt="Deluxe room">
+          <div class="card-body">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div style="font-weight:700">Deluxe Room</div>
+                <div class="muted" style="font-size:13px">AC • Attached washroom • Furnished</div>
+              </div>
+              <div class="price">₹12,500</div>
+            </div>
+            <div style="margin-top:8px;font-size:13px;color:var(--muted)">Best for professionals</div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="amenities">
+      <h2 style="padding:6px 24px">Amenities</h2>
+      <div style="padding:12px 24px;display:flex;gap:14px;flex-wrap:wrap">
+        <div class="pill">Wi‑Fi</div>
+        <div class="pill">Meals</div>
+        <div class="pill">24/7 Security</div>
+        <div class="pill">Laundry</div>
+        <div class="pill">Housekeeping</div>
+        <div class="pill">Geyser/Hot Water</div>
+        <div class="pill">Attached Bathroom</div>
+        <div class="pill">Power Backup</div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h2 style="padding:6px 24px">Gallery</h2>
+      <div class="gallery">
+        <img src="https://via.placeholder.com/600x400?text=Lobby" alt="Lobby">
+        <img src="https://via.placeholder.com/600x400?text=Room" alt="Room">
+        <img src="https://via.placeholder.com/600x400?text=Dining" alt="Dining">
+        <img src="https://via.placeholder.com/600x400?text=Facade" alt="Facade">
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2 style="padding:6px 24px">Contact & Booking</h2>
+      <div class="contact">
+        <div class="form">
+          <input type="text" id="name" placeholder="Your name" required />
+          <input type="email" id="email" placeholder="Email" required />
+          <input type="tel" id="phone" placeholder="Phone number" required />
+          <textarea id="msg" rows="4" placeholder="Message (dates, preferences)"></textarea>
+          <button class="btn" id="send">Send Enquiry</button>
+          <div style="margin-top:8px;color:var(--muted);font-size:13px">Or call: <strong>9545271155</strong></div>
+        </div>
+
+        <div style="border-radius:12px;overflow:hidden;box-shadow:0 8px 30px rgba(2,6,23,0.06)">
+          <!-- Replace src in iframe with your Google Maps embed link -->
+          <iframe title="Balaji PG location" src="https://www.google.com/maps/embed?pb=!1m18" width="100%" height="380" style="border:0" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding:18px 24px">
+      <h2>Testimonials</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px">
+        <div style="background:white;padding:12px;border-radius:10px">“Very safe and friendly staff. Clean rooms.”<div class="muted" style="margin-top:8px">— Priya</div></div>
+        <div style="background:white;padding:12px;border-radius:10px">“Good food and quick laundry.”<div class="muted" style="margin-top:8px">— Rohit</div></div>
+        <div style="background:white;padding:12px;border-radius:10px">“Ideal for working professionals.”<div class="muted" style="margin-top:8px">— Meera</div></div>
+      </div>
+    </section>
+
+    <section id="book" style="padding:18px 24px">
+      <h2>Ready to book?</h2>
+      <p class="muted">Send an enquiry, call or visit. We offer short-term and monthly plans.</p>
+      <a class="btn" href="#contact">Enquire Now</a>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap">
+      <div>
+        <div style="font-weight:700">Balaji PG Nagpur</div>
+        <div style="font-size:13px;color:#cfe7ff">Comfortable PG for ladies & gents • Contact: 9545271155</div>
+      </div>
+      <div class="muted">© 2025 Balaji PG Nagpur • All rights reserved</div>
+    </div>
+  </footer>
+
+  <script>
+    // Basic JS: send enquiry (example placeholder)
+    document.getElementById('send').addEventListener('click', function(){
+      var name=document.getElementById('name').value.trim();
+      var phone=document.getElementById('phone').value.trim();
+      if(!name||!phone){alert('Please enter name and phone');return}
+      alert('Enquiry sent (demo). Replace this with real form submission to your server or use Formspree / Netlify forms.');
+    });
+  </script>
+</body>
+</html>
